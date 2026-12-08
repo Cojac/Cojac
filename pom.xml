@@ -15,7 +15,7 @@
 
 	<groupId>com.github.cojac</groupId>
 	<artifactId>cojac</artifactId>
-	<version>1.6.0</version>
+	<version>1.6.1</version>
 	<name>COJAC</name>
 	<description>a tool that leverages in new ways the arithmetic capabilities of the Java programming language.</description>
 	<url>https://github.com/Cojac/</url>
@@ -95,7 +95,7 @@
 						<exclude>com/github/cojac/unit/Tests.java</exclude>
 						<exclude>com/github/cojac/poly/PolyTest.java</exclude>
 					</excludes>
-					<argLine>-javaagent:"${basedir}/src/test/resources/cojac-agent-test.jar"</argLine>
+					<argLine>-javaagent:"${basedir}/src/test/resources/cojac-agent-test.jar" --enable-native-access=ALL-UNNAMED</argLine>
                     <redirectTestOutputToFile>true</redirectTestOutputToFile>
                     <reuseForks>false</reuseForks>
                     <forkCount>1</forkCount>
@@ -124,7 +124,7 @@
 				<artifactId>maven-compiler-plugin</artifactId>
                 <version>3.13.0</version>
 				<configuration>
-					<release>17</release>
+					<release>25</release>
 				</configuration>
 			</plugin>
 			<plugin>
@@ -173,37 +173,36 @@
 			<scope>test</scope>
 		</dependency>
 
-
 		<dependency>
 			<groupId>commons-cli</groupId>
 			<artifactId>commons-cli</artifactId>
-			<version>1.9.0</version>
+			<version>1.11.0</version>
 		</dependency>
 
 		<dependency>
 			<groupId>org.ow2.asm</groupId>
 			<artifactId>asm</artifactId>
-			<version>9.7</version>
+			<version>9.11.1</version>
 		</dependency>
 		<dependency>
 			<groupId>org.ow2.asm</groupId>
 			<artifactId>asm-commons</artifactId>
-			<version>9.7</version>
+			<version>9.11.1</version>
 		</dependency>
 		<dependency>
 			<groupId>org.ow2.asm</groupId>
 			<artifactId>asm-tree</artifactId>
-			<version>9.7</version>
+			<version>9.11.1</version>
 		</dependency>
 		<dependency>
 			<groupId>org.ow2.asm</groupId>
 			<artifactId>asm-analysis</artifactId>
-			<version>9.7</version>
+			<version>9.11.1</version>
 		</dependency>
         <dependency>
             <groupId>org.ow2.asm</groupId>
             <artifactId>asm-util</artifactId>
-			<version>9.7</version>
+			<version>9.11.1</version>
         </dependency>
 
 		<dependency>
